@@ -1,7 +1,7 @@
 # Cuttle Apps common
 
-Shared Android components for CuttleTube (`angelfish`), CuttleFeed (`butterflyfish`),
-CuttleNotes (`squill`) and the Cuttle Apps installer (`shoal`). The repositories, packages
+Shared Android components for CuttleTube (`cuttletube`), CuttleFeed (`cuttlefeed`),
+CuttleNotes (`cuttlenotes`) and the Cuttle Apps installer (`cuttleapps`). The packages
 and artifact names keep their original names, so existing installs carry on updating. Licensed
 under GPL-3.0-or-later (see LICENSE). The first component is `SupportCard`:
 it preserves the host theme and accepts app-localised strings, accessibility
