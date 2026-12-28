@@ -105,3 +105,10 @@ The toolchain matches the apps: wrapper 9.8.2, AGP 9.5.0 with built-in Kotlin,
 Compose plugin 2.4.21, JDK 17, compile SDK 37 and min SDK 26. No signing setup is
 needed. CI runs `./gradlew :ui:test :ui:assembleRelease`; the card has no pure JVM
 logic requiring a separate unit test.
+
+## AI disclosure
+
+This library was mostly made by AI. Claude, from Anthropic, wrote most of the code, the tests and this README. By 28 December
+2026 it was credited on 12 of the 15 changes here, and the other three only merged its work.
+[calamityCocoa](https://github.com/calamityCocoa) decides what the apps should do. Changes are tested automatically, but nobody has
+read every line of the code.
