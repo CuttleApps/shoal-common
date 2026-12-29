@@ -1,0 +1,157 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.shoalapps.common",
+    "module": "shoal-ui",
+    "version": "1.0.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2026.09.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime"
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "shoal-ui-1.0.9.aar",
+          "url": "shoal-ui-1.0.9.aar",
+          "size": 91503,
+          "sha512": "58ca0bc5e3e9c593e902ad457b229fd8a786501c6cdaa237ca541fd49765d480edff2812ab36f6afa48c45317acf2d6b68891be3719deced96ec06c8a565d16d",
+          "sha256": "508db3e7608314ca33a13ac9bce3d5d02761a819b948f94db586e54a79b466f1",
+          "sha1": "e66fbffdfd5f78eaa23876d6405acaf28a6281e4",
+          "md5": "5baee6345c26e4a21ed84ee9357c0632"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime-saveable"
+        },
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.19.1"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2026.09.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime"
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "shoal-ui-1.0.9.aar",
+          "url": "shoal-ui-1.0.9.aar",
+          "size": 91503,
+          "sha512": "58ca0bc5e3e9c593e902ad457b229fd8a786501c6cdaa237ca541fd49765d480edff2812ab36f6afa48c45317acf2d6b68891be3719deced96ec06c8a565d16d",
+          "sha256": "508db3e7608314ca33a13ac9bce3d5d02761a819b948f94db586e54a79b466f1",
+          "sha1": "e66fbffdfd5f78eaa23876d6405acaf28a6281e4",
+          "md5": "5baee6345c26e4a21ed84ee9357c0632"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "shoal-ui-1.0.9-sources.jar",
+          "url": "shoal-ui-1.0.9-sources.jar",
+          "size": 14206,
+          "sha512": "06fbcbe378bf4aac628dcd9cdb70bb8e6e643805fc745c90971cc9cf6f13e19de007f3fa186c21e44744772e12579752c9e8d99825d2acddab14b38b830fc2fe",
+          "sha256": "32afbbf96854d1c360494dd86137024738b06e7cb5258b582ee7d6d60b6b8232",
+          "sha1": "3bb4d27f82d44742ba11dd372fc59b4f8461dc96",
+          "md5": "df8a662547e3eb1a3f5749c001d6c137"
+        }
+      ]
+    }
+  ]
+}

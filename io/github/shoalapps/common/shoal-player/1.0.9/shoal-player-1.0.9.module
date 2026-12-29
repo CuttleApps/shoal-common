@@ -1,0 +1,142 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.shoalapps.common",
+    "module": "shoal-player",
+    "version": "1.0.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.shoalapps.common",
+          "module": "shoal-expressive",
+          "version": {
+            "requires": "1.0.9"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "shoal-player-1.0.9.aar",
+          "url": "shoal-player-1.0.9.aar",
+          "size": 369311,
+          "sha512": "0ecc7d1a06b863c4912b58e4d2ddc8c934e3b0ef79ec509ed972d55e87844326319d4a0a62f6fb7712fb737b87db9d58a49d775f0a58da812ea7ad4853c9594f",
+          "sha256": "e53ce4f91b1c31ad399bb59f69f3e4440f746203b0a73c3a9e56d96a8925ab0a",
+          "sha1": "16cf2bc63fcad6efb1df7b40cabf1e03c11bb935",
+          "md5": "8a617a2c0dbfd234d82dfc08e1828987"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose.material",
+          "module": "material-icons-extended",
+          "version": {
+            "requires": "1.7.8"
+          }
+        },
+        {
+          "group": "androidx.compose.animation",
+          "module": "animation"
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.19.1"
+          }
+        },
+        {
+          "group": "org.bouncycastle",
+          "module": "bcprov-jdk18on",
+          "version": {
+            "requires": "1.84"
+          }
+        },
+        {
+          "group": "io.github.shoalapps.common",
+          "module": "shoal-expressive",
+          "version": {
+            "requires": "1.0.9"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "shoal-player-1.0.9.aar",
+          "url": "shoal-player-1.0.9.aar",
+          "size": 369311,
+          "sha512": "0ecc7d1a06b863c4912b58e4d2ddc8c934e3b0ef79ec509ed972d55e87844326319d4a0a62f6fb7712fb737b87db9d58a49d775f0a58da812ea7ad4853c9594f",
+          "sha256": "e53ce4f91b1c31ad399bb59f69f3e4440f746203b0a73c3a9e56d96a8925ab0a",
+          "sha1": "16cf2bc63fcad6efb1df7b40cabf1e03c11bb935",
+          "md5": "8a617a2c0dbfd234d82dfc08e1828987"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "shoal-player-1.0.9-sources.jar",
+          "url": "shoal-player-1.0.9-sources.jar",
+          "size": 53428,
+          "sha512": "c5f0bd1f3400fc5119943550397bbfd66a0d506dcc96f2d2a73d1e0630a6097d9049e232da21217dd9a2801556c5f6c705f890acb201278e148a5f53e1624c1f",
+          "sha256": "0279b58a851d1a512b95f2e0dfa676b6923e3d952cf376dda85117d8026fca73",
+          "sha1": "f67d569995f7b76892e757a57dd9c84b4b64c1d7",
+          "md5": "d59b8fbcebc0b0535d9e6144503caac4"
+        }
+      ]
+    }
+  ]
+}
