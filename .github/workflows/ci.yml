@@ -17,5 +17,12 @@ jobs:
           java-version: 17
       # Like the apps, use the Android SDK preinstalled on ubuntu-latest.
       - uses: gradle/actions/setup-gradle@v6
+      # The player's tests play to a pretend Apple TV and Chromecast, which open the video with FFmpeg.
+      - name: Get the pretend TVs ready
+        run: |
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg
+          python3 -m venv "$RUNNER_TEMP/tvs"
+          "$RUNNER_TEMP/tvs/bin/pip" install -q pyatv==0.18.0 srptools==0.2.0 PyChromecast==14.1.1
+          echo "PRETEND_TVS=$RUNNER_TEMP/tvs/bin/python" >> "$GITHUB_ENV"
       - name: Build and test
-        run: ./gradlew :ui:test :ui:assembleRelease :expressive:assembleRelease --stacktrace
+        run: ./gradlew :ui:test :player:testReleaseUnitTest :ui:assembleRelease :expressive:assembleRelease :player:assembleRelease --stacktrace

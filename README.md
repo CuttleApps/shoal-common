@@ -63,6 +63,25 @@ the Material 3 Expressive pieces: `PolygonShape`, `MorphShape`, `rememberMorphSh
 and runs against the same version as the tiles. Squill stays on stable Material 3 and uses only
 `shoal-ui`.
 
+## Video controls and casting
+
+`io.github.shoalapps.common:shoal-player` (same version, includes `shoal-expressive`) has what every
+app shows on top of a video, in `io.github.shoalapps.common.player`:
+
+- `VideoControls` with its gestures, `SeekBar`, `PlayPauseButton`, `FullscreenVideo` (pinch to fill),
+  `sheetDrag` and `swipeDownToExit`. They need a `VideoHandle`, not an engine: `rememberVideoHandle(player)`
+  makes one from a Media3 player, and an app with another engine writes its own.
+- `cast.CastButton` and `cast.castable(...)`, which send the video to a TV with Google Cast or AirPlay and
+  give the controls a handle for it. `cast.OnTvCover` covers the picture on the phone meanwhile.
+
+Google Cast is spoken directly, without Google's closed library, so it works on phones without Google
+Play Services and suits the GPL. AirPlay has no official way in from Android: this follows what the
+[pyatv](https://pyatv.dev) project (MIT) worked out. The TV fetches from the phone (`Relay`) whatever it
+can't fetch itself. Copy-protected video isn't supported. `ci/pretend_tvs.py` plays both kinds of TV in the
+tests; it uses pyatv's and pychromecast's own code, and set `PRETEND_TVS` to a Python that has them to run it.
+
+An app that targets Android 17 (SDK 37) must declare `ACCESS_LOCAL_NETWORK`; the button asks for it.
+
 ## How changes reach everyone
 
 Pull requests build and test the library. Each main push publishes

@@ -5,7 +5,7 @@ import shutil
 import sys
 
 # Every artifact each release publishes, all at the same version.
-ARTIFACTS = ("shoal-ui", "shoal-expressive")
+ARTIFACTS = ("shoal-ui", "shoal-expressive", "shoal-player")
 
 
 def files(directory):
