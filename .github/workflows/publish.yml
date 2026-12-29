@@ -48,7 +48,7 @@ jobs:
           rsync -a --exclude='.git' build/maven/ build/repo/
 
       - name: Test, build and publish into the accumulated repository
-        run: ./gradlew :ui:test :ui:assembleRelease :expressive:assembleRelease :player:testReleaseUnitTest :player:assembleRelease publishReleasePublicationToPagesRepository
+        run: ./gradlew :ui:test :ui:assembleRelease :expressive:assembleRelease :player:testDebugUnitTest :player:assembleRelease publishReleasePublicationToPagesRepository
 
       - name: Preserve immutable versions and update the latest marker
         env:

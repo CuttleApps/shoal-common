@@ -25,4 +25,4 @@ jobs:
           "$RUNNER_TEMP/tvs/bin/pip" install -q pyatv==0.18.0 srptools==0.2.0 PyChromecast==14.1.1
           echo "PRETEND_TVS=$RUNNER_TEMP/tvs/bin/python" >> "$GITHUB_ENV"
       - name: Build and test
-        run: ./gradlew :ui:test :player:testReleaseUnitTest :ui:assembleRelease :expressive:assembleRelease :player:assembleRelease --stacktrace
+        run: ./gradlew :ui:test :player:testDebugUnitTest :ui:assembleRelease :expressive:assembleRelease :player:assembleRelease --stacktrace

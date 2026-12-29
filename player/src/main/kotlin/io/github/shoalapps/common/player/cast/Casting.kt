@@ -289,7 +289,9 @@ fun castable(key: Any?, local: VideoHandle, video: suspend () -> CastVideo?): Vi
     val make by rememberUpdatedState(video)
     val here by rememberUpdatedState(local)
     LaunchedEffect(key, Casting.on) {
-        if (key == null || !Casting.on || Casting.key == key) return@LaunchedEffect
+        if (key == null || !Casting.on) return@LaunchedEffect
+        // Opened again while it's on the TV: this phone stays quiet.
+        if (Casting.key == key) { here.pause(); return@LaunchedEffect }
         val from = here.positionMs
         here.pause()
         val made = try { make() } catch (e: CancellationException) { throw e } catch (_: Exception) { null }
