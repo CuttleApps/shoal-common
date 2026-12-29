@@ -103,7 +103,8 @@ internal fun Context.activity(): Activity? = generateSequence(this) { (it as? Co
 fun VideoControls(
     video: VideoHandle,
     fullscreen: Boolean,
-    onLeave: () -> Unit,
+    /** The button at the start of the top row. None if the app has a way out elsewhere. */
+    onLeave: (() -> Unit)?,
     modifier: Modifier = Modifier,
     leaveIcon: ImageVector = if (fullscreen) Icons.Rounded.FullscreenExit else Icons.Rounded.KeyboardArrowDown,
     leaveLabel: String = "Minimise",
@@ -201,7 +202,7 @@ fun VideoControls(
         AnimatedVisibility(visible && !holding, enter = fadeIn(), exit = fadeOut()) {
             Box(Modifier.fillMaxSize().background(Color.Black.copy(alpha = 0.42f)).padding(padding)) {
                 Row(Modifier.fillMaxWidth().align(Alignment.TopStart).padding(4.dp), verticalAlignment = Alignment.CenterVertically) {
-                    ControlButton(leaveIcon, leaveLabel, onLeave)
+                    if (onLeave != null) ControlButton(leaveIcon, leaveLabel, onLeave)
                     Text(
                         title.orEmpty(), localise = false, color = Color.White, maxLines = 1, overflow = TextOverflow.Ellipsis,
                         style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f).padding(horizontal = 4.dp),

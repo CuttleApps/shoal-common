@@ -58,12 +58,15 @@ object AppLanguage {
 
     fun translate(context: Context, text: String, tag: String): String {
         return catalogue.translate(text, tag) { candidate ->
-            runCatching {
-                val json = JSONObject(context.assets.open("i18n/$candidate.json").bufferedReader().use { it.readText() })
-                json.keys().asSequence().associateWith { json.getString(it) }
-            }.getOrDefault(emptyMap())
+            // The shared player brings words of its own. The app's win where both have them.
+            read(context, "i18n/shared/$candidate.json") + read(context, "i18n/$candidate.json")
         }
     }
+
+    private fun read(context: Context, name: String): Map<String, String> = runCatching {
+        val json = JSONObject(context.assets.open(name).bufferedReader().use { it.readText() })
+        json.keys().asSequence().associateWith { json.getString(it) }
+    }.getOrDefault(emptyMap())
 
     @Composable
     fun text(source: String): String {

@@ -182,7 +182,13 @@ internal class Relay(address: InetAddress) : java.io.Closeable {
             fields += "Content-Range: bytes $from-${from + length - 1}/${bytes.total ?: "*"}"
             head("206 Partial Content", fields)
         } else head("200 OK", fields)
-        if (body) { stream.copyTo(this, 65_536); flush() }
+        if (body) {
+            // A file on the phone goes on past the part that was asked for.
+            var left = length ?: Long.MAX_VALUE
+            val bin = ByteArray(65_536)
+            while (left > 0) { val n = stream.read(bin, 0, minOf(left, bin.size.toLong()).toInt()); if (n < 0) break; write(bin, 0, n); left -= n }
+            flush()
+        }
     }
 
     private fun OutputStream.head(status: String, fields: List<String>) {
