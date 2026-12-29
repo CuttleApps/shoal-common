@@ -32,7 +32,7 @@ import io.sentry.android.core.SentryAndroid
  * Error reports, only with your agreement. Crashes and errors go to Cuttle Apps' Sentry project so bugs
  * can be fixed: the error, the app and Android version and the phone model. No account details,
  * no names, no history, no screenshots, no IP address kept. Off unless you say yes.
- * See https://shoalapps.github.io/privacy.html
+ * See https://cuttleapps.github.io/privacy.html
  *
  * The app supplies Sentry (io.sentry:sentry-android); this library only builds against it, so apps
  * without error reports don't carry it.
@@ -149,6 +149,6 @@ class ErrorReports(private val config: Config) {
     companion object {
         /** Kept from the apps' own copies, so consent already given carries over. */
         const val PREFS = "telemetry"
-        const val PRIVACY_URL = "https://shoalapps.github.io/privacy.html"
+        const val PRIVACY_URL = "https://cuttleapps.github.io/privacy.html"
     }
 }

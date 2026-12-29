@@ -63,7 +63,7 @@ publishing {
             pom {
                 name = "Cuttle Apps Player"
                 description = "Video controls, gestures and casting shared by Cuttle Apps"
-                url = "https://github.com/ShoalApps/shoal-common"
+                url = "https://github.com/CuttleApps/shoal-common"
                 licenses {
                     license {
                         name = "GNU General Public License v3.0 or later"

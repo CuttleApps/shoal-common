@@ -58,7 +58,7 @@ publishing {
             pom {
                 name = "Cuttle Apps Expressive"
                 description = "Material 3 Expressive shapes and settings tiles shared by Cuttle Apps"
-                url = "https://github.com/ShoalApps/shoal-common"
+                url = "https://github.com/CuttleApps/shoal-common"
                 licenses {
                     license {
                         name = "GNU General Public License v3.0 or later"

@@ -13,7 +13,7 @@ and uses stable Compose Material3 APIs from BOM 2026.09.00.
 In `dependencyResolutionManagement.repositories` in `settings.gradle.kts`:
 
 ```kotlin
-maven("https://shoalapps.github.io/shoal-common/") {
+maven("https://cuttleapps.github.io/shoal-common/") {
     content { includeGroup("io.github.shoalapps.common") }
 }
 ```
@@ -95,9 +95,9 @@ existing version directories are unchanged, overlays the result, and writes
 `latest.txt` only once the artifact is in place. Configure GitHub Pages to serve
 the root of `maven`; no separate Pages deployment workflow is needed.
 
-Artifacts: https://shoalapps.github.io/shoal-common/io/github/shoalapps/common/shoal-ui/
+Artifacts: https://cuttleapps.github.io/shoal-common/io/github/shoalapps/common/shoal-ui/
 
-Latest marker: https://shoalapps.github.io/shoal-common/latest.txt
+Latest marker: https://cuttleapps.github.io/shoal-common/latest.txt
 
 Each app checks hourly, tests and compiles a changed pin, commits it only on
 success, then explicitly dispatches its release workflow. The initial `1.0.1`
